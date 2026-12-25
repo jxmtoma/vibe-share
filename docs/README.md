@@ -1,18 +1,14 @@
 # VibeShare for Mac
 
-Share what you built with ChatGPT (Codex) or Claude Code. Friends can read a project on their phones and revisit the same link for updates. Reading a public project requires no account or installation.
+Turn a local coding session into a project update. Friends can open your link on their phones and return to it for later versions. Reading a public project requires no account or installation.
 
-[Browse projects](https://vibeshare.jxmtoma.workers.dev/) · [Mac setup guide](https://vibeshare.jxmtoma.workers.dev/setup) · [Download the Mac starter](https://github.com/jxmtoma/vibe-share/releases/latest/download/vibeshare-mac.zip)
+## Connect Codex or Claude Code
 
-## Connect a coding app
+1. Open [Set up on Mac](https://vibeshare.jxmtoma.workers.dev/setup) and choose **Copy setup prompt**.
+2. Paste it into a local Codex or Claude Code session on your Mac. The agent checks for an existing installation, verifies the download if needed, installs the plugin and starts VibeShare. To connect both apps, use the prompt once in each.
+3. Review the hooks in **Settings → Hooks** in ChatGPT or `/hooks` in Claude Code. If asked to restart, start a new coding session and send **Use VibeShare to connect this Mac**.
+4. Open the private pairing link and choose **Connect this browser**. Go to [My sessions](http://localhost:5173/sessions) and use **This Mac → Check plugins**. Enable tracking for the apps you choose.
 
-1. Install [Node.js](https://nodejs.org/en/download) 22.13 or newer and the coding app you use. ChatGPT for Mac bundles the Codex CLI. Claude users need the Claude Code CLI.
-2. In [Releases](https://github.com/jxmtoma/vibe-share/releases/latest), choose **vibeshare-mac.zip** under Assets. The automatic source archives contain only the release documentation. To check the download, save **vibeshare-mac.sha256** alongside the ZIP and run `shasum -a 256 -c vibeshare-mac.sha256` in that folder.
-3. Unzip the package somewhere permanent. Open Terminal in the extracted VibeShare folder. Run `node setup.mjs chatgpt`, `node setup.mjs claude` or `node setup.mjs both`.
-4. Run `node start.mjs` and keep Terminal open. Restart your coding app and review the plugin hooks in **Settings → Hooks** in ChatGPT or `/hooks` in Claude Code.
-5. In a new local coding session, send **Use VibeShare to connect this Mac**. Open the one-time link privately and confirm the connection.
-6. In [My sessions](http://localhost:5173/sessions), open **This Mac → Check plugins**, then enable tracking for the apps you want. Choose **Auto-drafts → In the original conversation** to have the coding agent prepare updates.
+Turn on **Auto-drafts** and choose **In the original conversation** for project summaries written by your coding agent. The first draft stays private until you publish it. Public project pages and their previous versions are visible to anyone. Automatic public updates require a separate opt-in for a specific project and session. Web publishing currently requires a builder invitation.
 
-Tracking is optional and applies to local coding sessions. Regular browser chats are unsupported. Your first draft stays private until you choose to publish it. Public project pages and earlier versions are visible to anyone. The public beta currently requires a builder invitation to publish.
-
-Already paired? Check your plugins before reinstalling. If an update changes a hook, review it again before sending your next message.
+[Browse projects](https://vibeshare.jxmtoma.workers.dev/) · [Mac setup and manual installation](https://vibeshare.jxmtoma.workers.dev/setup) · [Releases and checksums](https://github.com/jxmtoma/vibe-share/releases/latest)
