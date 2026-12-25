@@ -9,6 +9,13 @@ Turn a local coding session into a project update. Friends can open your link on
 3. Review the hooks in **Settings → Hooks** in ChatGPT or `/hooks` in Claude Code. If asked to restart, start a new coding session and send **Use VibeShare to connect this Mac**.
 4. Open the private pairing link and choose **Connect this browser**. Go to [My sessions](http://localhost:5173/sessions) and use **This Mac → Check plugins**. Enable tracking for the apps you choose.
 
-Turn on **Auto-drafts** and choose **In the original conversation** for project summaries written by your coding agent. The first draft stays private until you publish it. Public project pages and their previous versions are visible to anyone. Automatic public updates require a separate opt-in for a specific project and session. Web publishing currently requires a builder invitation.
+## Publish once and keep the same link
+
+1. Under **This Mac**, turn on **Auto-drafts** and set **Post writer** to **In the original conversation**. For automatic updates, also turn on **Auto-publish updates**. Review the audience notice before enabling it.
+2. Finish a task in a new local coding session. Review the draft in **My sessions** and publish it locally.
+3. Choose **Share → Review online** on that post. Use your builder invitation or sign in. In that same tab, check **Automatically publish future session updates** if you want new summaries to appear on your public page. Confirm public sharing and publish.
+4. Keep VibeShare running and continue the same session. The next completed task that produces a summary updates that link. Friends can open earlier versions in history.
+
+Anyone can see the public page and its history. Leave the automatic option unchecked for a one-time copy. To stop ongoing updates, open **Edit** on the project.
 
 [Browse projects](https://vibeshare.jxmtoma.workers.dev/) · [Mac setup and manual installation](https://vibeshare.jxmtoma.workers.dev/setup) · [Releases and checksums](https://github.com/jxmtoma/vibe-share/releases/latest)
