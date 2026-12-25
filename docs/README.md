@@ -16,6 +16,8 @@ Turn a local coding session into a project update. Friends can open your link on
 3. Choose **Share → Review online** on that post. Use your builder invitation or sign in. In that same tab, check **Automatically publish future session updates** if you want new summaries to appear on your public page. Confirm public sharing and publish.
 4. Keep VibeShare running and continue the same session. The next completed task that produces a summary updates that link. Friends can open earlier versions in history.
 
+With automatic publishing on, Claude Code plugin 0.4.5 or later can ask Claude once to check for a missed summary after file edits. This may use one extra model step in the same conversation. Only saved summaries update the page.
+
 Anyone can see the public page and its history. Leave the automatic option unchecked for a one-time copy. To stop ongoing updates, open **Edit** on the project.
 
 [Browse projects](https://vibeshare.jxmtoma.workers.dev/) · [Mac setup and manual installation](https://vibeshare.jxmtoma.workers.dev/setup) · [Releases and checksums](https://github.com/jxmtoma/vibe-share/releases/latest)
